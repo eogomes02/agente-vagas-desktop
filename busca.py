@@ -24,7 +24,7 @@ def consulta_nativa(site,cursor):
     rodada,pos=divmod(cursor,len(termos)*2)
     termo=termos[pos//2]
     pagina=0 if rodada%2==0 else 1+(rodada//2)%2
-    local='Rio de Janeiro, RJ' if pos%2 else 'Brasil'
+    local='Brasil' if pos%2 else 'Brasil'
     if site=='linkedin':
         params=dict(keywords=termo,location=local,sortBy='DD',start=25*pagina,f_AL='true',f_TPR='r604800')
         if not pos%2:params['f_WT']='2'
