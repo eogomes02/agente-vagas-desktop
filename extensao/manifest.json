@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "name": "AI Job Agent",
+  "version": "7.2",
+  "background": {
+    "scripts": [
+      "local.js",
+      "form.js",
+      "runner.js",
+      "cinco.js",
+      "nativas.js",
+      "background.js"
+    ]
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "https://www.linkedin.com/*",
+    "https://br.linkedin.com/*",
+    "https://br.indeed.com/*",
+    "https://www.indeed.com/*",
+    "https://smartapply.indeed.com/*",
+    "http://127.0.0.1:8766/*",
+    "https://www.catho.com.br/*",
+    "https://www.infojobs.com.br/*",
+    "https://*.gupy.io/*"
+  ],
+  "browser_action": {
+    "default_popup": "popup.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ai-job-agent@example.invalid"
+    }
+  }
+}
